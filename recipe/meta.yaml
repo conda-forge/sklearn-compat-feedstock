@@ -1,13 +1,13 @@
 {% set name = "sklearn-compat" %}
-{% set version = "0.1.6" %}
+{% set version = "0.1.7" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/sklearn_compat-{{ version }}.tar.gz
-  sha256: 8fd4731b4f709b66641b8f49c954dafec7e3b60afc48f2cfd298356c713277c6
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/sklearn_compat-{{ version }}.tar.gz
+  sha256: 2f5a3df7bcb3d062d26a578b8238012bd9116725ab5a639b378f2b4f3ade8c9f
 
 build:
   noarch: python
